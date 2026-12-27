@@ -46,6 +46,7 @@
         <li><a href="#about">عن العيادة</a></li>
         <li><a href="#team">فريقنا</a></li>
         <li><a href="#reviews">آراء المرضى</a></li>
+        <li><a href="#location">الموقع</a></li>
         <li><a href="#faq">أسئلة شائعة</a></li>
       </ul>
       <a class="btn btn--primary btn--sm nav__cta" href="#booking">احجز موعدك</a>
@@ -135,13 +136,32 @@
         </p>
       </header>
 
-      <div class="cards cards--3">
+            <div class="price-band" data-reveal>
+        <div class="price-band__item">
+          <span>الكشف والاستشارة</span>
+          <strong>150 جنيه</strong>
+          <small>شامل الفحص والأشعة البانورامية</small>
+        </div>
+        <div class="price-band__item">
+          <span>استشارة تقويم</span>
+          <strong>250 جنيه</strong>
+          <small>مع دراسة الحالة وخطة العلاج</small>
+        </div>
+        <div class="price-band__item">
+          <span>أشعة مقطعية</span>
+          <strong>400 جنيه</strong>
+          <small>بتتحسب قبل الزراعة بس</small>
+        </div>
+      </div>
+
+<div class="cards cards--3">
         <article class="service-card" data-reveal style="--d:.05s">
           <span class="service-card__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="M12 5.8c-1.6 0-2.1-.9-3.4-.9-2 0-3.4 1.9-3.4 4.4 0 1.8.5 2.9 1.2 4.3.5 1 .7 2.1.9 3.4.2 1.5.4 3.3 1.7 3.3 1 0 1.1-1.5 1.3-2.9.2-1.3.4-2.8 1.7-2.8s1.5 1.5 1.7 2.8c.2 1.4.3 2.9 1.3 2.9 1.3 0 1.5-1.8 1.7-3.3.2-1.3.4-2.4.9-3.4.7-1.4 1.2-2.5 1.2-4.3 0-2.5-1.4-4.4-3.4-4.4-1.3 0-1.8.9-3.4.9z"/><path d="M12 8.9v3.8M10.1 10.8h3.8"/></svg>
           </span>
           <h3>حشو الأسنان</h3>
           <p>حشو تجميلي بلون السن بالضبط، بعد تنظيف التسوس وتصوير الحالة رقميًا للتأكد إن مفيش تسوس مخفي.</p>
+          <p class="service-card__price">يبدأ من <b>700</b> جنيه</p>
           <p class="service-card__meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> جلسة من 45 دقيقة</p>
         </article>
 
@@ -151,6 +171,7 @@
           </span>
           <h3>تقويم الأسنان</h3>
           <p>تقويم معدني وشفاف للكبار والصغار، بخطة علاج مكتوبة ومواعيد شد شهرية، ومتابعة صور لكل مرحلة.</p>
+          <p class="service-card__price">يبدأ من <b>12,000</b> جنيه</p>
           <p class="service-card__meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> من 12 لـ 24 شهر</p>
         </article>
 
@@ -160,6 +181,7 @@
           </span>
           <h3>زراعة الأسنان</h3>
           <p>زراعة فورية ومتأخرة بغرسات أصلية، مع تقييم كامل لعظم الفك وأشعة مقطعية قبل الجراحة.</p>
+          <p class="service-card__price">يبدأ من <b>9,000</b> جنيه</p>
           <p class="service-card__meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> جلسة جراحية + متابعة 3 شهور</p>
         </article>
 
@@ -169,6 +191,7 @@
           </span>
           <h3>تبييض الأسنان</h3>
           <p>تبييض بالليزر في جلسة واحدة، بدرجات محسوبة على لون سنك الطبيعي من غير حساسية بعد الجلسة.</p>
+          <p class="service-card__price">يبدأ من <b>2,500</b> جنيه</p>
           <p class="service-card__meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> جلسة من 60 دقيقة</p>
         </article>
 
@@ -178,6 +201,7 @@
           </span>
           <h3>تنظيف وتلميع</h3>
           <p>إزالة الجير والتصبغات بالموجات فوق الصوتية، وعلاج التهاب اللثة لو موجود، وتلميع في نفس الجلسة.</p>
+          <p class="service-card__price">يبدأ من <b>800</b> جنيه</p>
           <p class="service-card__meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> جلسة من 40 دقيقة</p>
         </article>
 
@@ -187,12 +211,13 @@
           </span>
           <h3>علاج جذور (عصب)</h3>
           <p>علاج عصب بميكروسكوب وبنج موضعي، للحفاظ على السن الطبيعي بدل خلعه، وغالبًا في جلسة واحدة.</p>
+          <p class="service-card__price">يبدأ من <b>1,500</b> جنيه</p>
           <p class="service-card__meta"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> جلسة من 90 دقيقة</p>
         </article>
       </div>
 
       <p class="section-note" data-reveal>
-        مش لاقي الخدمة اللي محتاجها؟ كلمنا وهنقولك بصراحة إذا كانت متاحة عندنا أو محتاجة تحويل.
+        الأسعار تقديرية للعرض وبتتأكد في الكشف. مش لاقي الخدمة اللي محتاجها؟ كلمنا وهنقولك بصراحة إذا كانت متاحة عندنا أو محتاجة تحويل.
         <a href="#booking">احجز كشف واستشارة</a>
       </p>
     </div>
@@ -279,6 +304,10 @@
             <h3>د. مريم الشريف</h3>
             <p class="doctor__role">أخصائية تقويم الأسنان</p>
             <p>ماجستير تقويم الأسنان من جامعة القاهرة، و9 سنين خبرة في التقويم المعدني والشفاف للكبار والأطفال.</p>
+            <p class="doctor__hours">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><b>المواعيد:</b> السبت والاثنين والأربعاء<span class="doctor__hours-time">4 م – 9 م</span></span>
+            </p>
             <ul class="doctor__tags">
               <li>تقويم شفاف</li>
               <li>تقويم أطفال</li>
@@ -294,6 +323,10 @@
             <h3>د. أحمد فتحي</h3>
             <p class="doctor__role">استشاري زراعة وتجميل الأسنان</p>
             <p>زمالة زراعة الأسنان، وأكتر من 1,200 غرسة اتعملت في العيادة، ومتخصص في تركيبات الزيركون والفينير.</p>
+            <p class="doctor__hours">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><b>المواعيد:</b> الأحد والثلاثاء والخميس<span class="doctor__hours-time">2 م – 8 م</span></span>
+            </p>
             <ul class="doctor__tags">
               <li>زراعة فورية</li>
               <li>فينير</li>
@@ -309,6 +342,10 @@
             <h3>د. هالة منصور</h3>
             <p class="doctor__role">أخصائية علاج جذور وأسنان أطفال</p>
             <p>بتتعامل مع حالات العصب المعقدة بالميكروسكوب، وليها خبرة 7 سنين في علاج أسنان الأطفال بأساليب مريحة.</p>
+            <p class="doctor__hours">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              <span><b>المواعيد:</b> السبت والثلاثاء والخميس<span class="doctor__hours-time">10 ص – 4 م</span></span>
+            </p>
             <ul class="doctor__tags">
               <li>علاج عصب</li>
               <li>أسنان أطفال</li>
@@ -473,7 +510,7 @@
       <div class="booking__copy" data-reveal>
         <p class="eyebrow">حجز موعد</p>
         <h2>احجز ميعادك في دقيقة</h2>
-        <p>اختار الخدمة والميعاد اللي يناسبك، وهنكلمك على نفس الرقم لتأكيد الميعاد. الحجز مش نهائي غير بعد التأكيد بالتليفون.</p>
+        <p>اختار التخصص والميعاد اللي يناسبك، وهنبعتلك تفاصيل الحجز على واتساب العيادة في نفس اللحظة. الحجز مش نهائي غير بعد التأكيد بالتليفون.</p>
 
         <ul class="contact-list">
           <li>
@@ -499,7 +536,7 @@
             <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/><circle cx="12" cy="10.5" r="2.4"/></svg>
           </div>
           <p>الدقي — على بعد 4 دقايق من محطة المترو</p>
-          <a href="https://maps.google.com/?q=%D8%A7%D9%84%D8%AF%D9%82%D9%8A+%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9" target="_blank" rel="noopener">افتح الموقع على الخريطة</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D8%B5%D8%AF%D9%82%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9" target="_blank" rel="noopener">افتح الموقع على جوجل مابس</a>
         </div>
       </div>
 
@@ -522,32 +559,41 @@
             <p class="field__error" data-error-for="phone"></p>
           </div>
 
-          <div class="field-row">
+          <div class="field-row field-row--3">
             <div class="field">
-              <label for="service">الخدمة المطلوبة *</label>
+              <label for="specialty">التخصص المطلوب *</label>
               <div class="select-wrap">
-                <select id="service" name="service" required>
-                  <option value="" selected disabled>اختار الخدمة</option>
-                  <option>كشف واستشارة</option>
-                  <option>حشو الأسنان</option>
-                  <option>تقويم الأسنان</option>
-                  <option>زراعة الأسنان</option>
-                  <option>تبييض الأسنان</option>
-                  <option>تنظيف وتلميع</option>
+                <select id="specialty" name="specialty" required>
+                  <option value="" selected disabled>اختار التخصص</option>
+                  <option>كشف واستشارة عامة</option>
+                  <option>تقويم أسنان</option>
+                  <option>زراعة وتجميل</option>
                   <option>علاج جذور (عصب)</option>
+                  <option>أسنان أطفال</option>
+                  <option>تبييض وتنظيف</option>
                 </select>
               </div>
-              <p class="field__error" data-error-for="service"></p>
+              <p class="field__error" data-error-for="specialty"></p>
             </div>
 
             <div class="field">
-              <label for="date">الميعاد المقترح *</label>
+              <label for="date">اليوم *</label>
               <div class="select-wrap">
                 <select id="date" name="date" required>
                   <option value="" selected disabled>اختار اليوم</option>
                 </select>
               </div>
               <p class="field__error" data-error-for="date"></p>
+            </div>
+
+            <div class="field">
+              <label for="time">الميعاد *</label>
+              <div class="select-wrap">
+                <select id="time" name="time" required>
+                  <option value="" selected disabled>اختار الساعة</option>
+                </select>
+              </div>
+              <p class="field__error" data-error-for="time"></p>
             </div>
           </div>
 
@@ -557,7 +603,7 @@
           </div>
 
           <button class="btn btn--primary btn--block" type="submit">
-            تأكيد الحجز
+            تأكيد الحجز على واتساب
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>
           </button>
           <p class="form-note">
@@ -570,8 +616,8 @@
           <div class="booking-success__icon" aria-hidden="true">
             <svg viewBox="0 0 24 24"><path d="m5 13 4 4 10-10"/></svg>
           </div>
-          <h3>وصلنا طلب الحجز</h3>
-          <p>هنكلمك على <b id="successPhone" dir="ltr"></b> خلال ساعة عمل لتأكيد الميعاد. لو مستعجل، ابعتلنا التفاصيل على واتساب.</p>
+          <h3>طلبك جاهز على واتساب</h3>
+          <p>فتحنا لك واتساب العيادة ورسالة الحجز جاهزة — دوس إرسال وهنأكدلك الميعاد على <b id="successPhone" dir="ltr"></b>. لو الصفحة ما فتحتش، دوس الزرار اللي تحت.</p>
           <ul class="booking-success__summary" id="successSummary"></ul>
           <div class="booking-success__actions">
             <a class="btn btn--primary" id="waSend" href="#" target="_blank" rel="noopener">
@@ -583,6 +629,26 @@
           <p class="form-note form-note--center">الصفحة دي نموذج عرض، والبيانات مش بتتحفظ على أي سيرفر.</p>
         </div>
       </div>
+    </div>
+
+    <div class="map-band" id="location" data-reveal>
+        <div class="map-band__frame">
+          <div class="map-band__ph" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 21s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.6-7 10-7 10z"/><circle cx="12" cy="10.5" r="2.4"/></svg>
+            <span>خريطة جوجل — 12 شارع مصدق، الدقي</span>
+          </div>
+          <iframe title="موقع عيادة بسمة على خريطة جوجل" src="https://maps.google.com/maps?q=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D8%B5%D8%AF%D9%82%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9&amp;output=embed&amp;hl=ar" width="100%" height="100%" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="border:0"></iframe>
+        </div>
+        <div class="map-band__card">
+          <p class="eyebrow">موقعنا</p>
+          <h3>العيادة على الخريطة</h3>
+          <p class="map-band__addr">12 شارع مصدق، الدقي، الجيزة — على بعد 4 دقايق من مترو الدقي</p>
+          <ul class="map-band__hours">
+            <li><span>السبت – الخميس</span><b>10 ص – 9 م</b></li>
+            <li><span>الجمعة</span><b>مقفول</b></li>
+          </ul>
+          <a class="btn btn--primary btn--sm" href="https://www.google.com/maps/search/?api=1&amp;query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%85%D8%B5%D8%AF%D9%82%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9" target="_blank" rel="noopener">افتح في جوجل مابس</a>
+        </div>
     </div>
   </section>
 
@@ -697,6 +763,11 @@
 
 <a class="wa-float" href="https://wa.me/201000000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%85%D9%88%D8%B9%D8%AF" target="_blank" rel="noopener" aria-label="تواصل معنا على واتساب">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.15-4.75-4.15-4.9-4.35-.14-.2-1.16-1.55-1.16-2.96 0-1.4.73-2.09.99-2.38.26-.29.56-.36.75-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.97.87 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
+</a>
+
+<a class="wa-bar" href="https://wa.me/201000000000?text=%D9%85%D8%B1%D8%AD%D8%A8%D9%8B%D8%A7%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm5.8 14.03c-.24.68-1.4 1.3-1.93 1.35-.53.05-1.02.24-3.45-.72-2.92-1.15-4.75-4.15-4.9-4.35-.14-.2-1.16-1.55-1.16-2.96 0-1.4.73-2.09.99-2.38.26-.29.56-.36.75-.36.19 0 .38 0 .55.01.18.01.41-.07.64.49.24.58.8 1.97.87 2.11.07.14.12.31.02.5-.1.19-.15.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.29-.12.57.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.41.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.64-.14.26.1 1.65.78 1.93.92.29.14.48.21.55.33.07.12.07.7-.17 1.38z"/></svg>
+  احجز كشف على واتساب
 </a>
 
 <script src="assets/js/main.js" defer></script>
