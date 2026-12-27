@@ -165,7 +165,23 @@
     }
   }
 
+  /* مواعيد الكشف: من 10 ص لـ 8 م كل نص ساعة */
+  var timeSelect = document.getElementById("time");
+  if (timeSelect) {
+    for (var h = 10; h <= 20; h++) {
+      for (var m = 0; m < 60; m += 30) {
+        if (h === 20 && m === 30) continue;
+        var hour12 = h % 12 === 0 ? 12 : h % 12;
+        var tOpt = document.createElement("option");
+        tOpt.value = pad(h) + ":" + pad(m);
+        tOpt.textContent = hour12 + ":" + pad(m) + " " + (h < 12 ? "ص" : "م");
+        timeSelect.appendChild(tOpt);
+      }
+    }
+  }
+
   function setError(field, message) {
+    if (!field) return;
     var wrap = field.closest(".field");
     if (!wrap) return;
     var box = wrap.querySelector(".field__error");
@@ -184,8 +200,9 @@
     var ok = true;
     var name = form.name;
     var phone = form.phone;
-    var service = form.service;
+    var specialty = form.specialty;
     var date = form.date;
+    var time = form.time;
 
     if (!name.value.trim() || name.value.trim().length < 3) {
       setError(name, "اكتب الاسم بالكامل (3 حروف على الأقل).");
@@ -198,18 +215,23 @@
       ok = false;
     } else setError(phone, "");
 
-    if (!service.value) {
-      setError(service, "اختار الخدمة المطلوبة.");
+    if (!specialty.value) {
+      setError(specialty, "اختار التخصص المطلوب.");
       ok = false;
-    } else setError(service, "");
+    } else setError(specialty, "");
 
     if (!date.value) {
-      setError(date, "اختار الميعاد اللي يناسبك.");
+      setError(date, "اختار اليوم اللي يناسبك.");
       ok = false;
     } else if (date.value < todayISO()) {
       setError(date, "الميعاد لازم يبقى من النهاردة ورايح.");
       ok = false;
     } else setError(date, "");
+
+    if (!time.value) {
+      setError(time, "اختار الساعة اللي تناسبك.");
+      ok = false;
+    } else setError(time, "");
 
     return ok;
   }
@@ -234,19 +256,23 @@
 
       var name = form.name.value.trim();
       var digits = form.phone.value.replace(/[^\d]/g, "").replace(/^20/, "0");
-      var service = form.service.value;
+      var specialty = form.specialty.value;
       var dateText = form.date.options[form.date.selectedIndex].text;
+      var timeText = form.time.options[form.time.selectedIndex].text;
       var notes = form.notes.value.trim();
 
       if (successPhone) successPhone.textContent = digits;
       if (successSummary) {
         successSummary.innerHTML = "";
-        [
+        var rows = [
           ["الاسم", name],
           ["الموبايل", digits],
-          ["الخدمة", service],
-          ["الميعاد المقترح", dateText]
-        ].forEach(function (row) {
+          ["التخصص", specialty],
+          ["اليوم", dateText],
+          ["الميعاد", timeText]
+        ];
+        if (notes) rows.push(["ملاحظات", notes]);
+        rows.forEach(function (row) {
           var li = document.createElement("li");
           var label = document.createElement("span");
           var value = document.createElement("b");
@@ -258,18 +284,23 @@
         });
       }
 
-      var message = "مرحبًا، عايز أحجز موعد في عيادة بسمة.\n"
+      var message = "مرحبًا، عايز أحجز كشف في عيادة بسمة.\n"
         + "الاسم: " + name + "\n"
         + "الموبايل: " + digits + "\n"
-        + "الخدمة: " + service + "\n"
-        + "الميعاد المقترح: " + dateText
+        + "التخصص: " + specialty + "\n"
+        + "اليوم: " + dateText + "\n"
+        + "الميعاد: " + timeText
         + (notes ? "\nملاحظات: " + notes : "");
 
-      if (waSend) waSend.href = "https://wa.me/" + CLINIC_WA + "?text=" + encodeURIComponent(message);
+      var url = "https://wa.me/" + CLINIC_WA + "?text=" + encodeURIComponent(message);
+      if (waSend) waSend.href = url;
 
       form.hidden = true;
       success.hidden = false;
       success.scrollIntoView({ behavior: reduceMotion ? "auto" : "smooth", block: "center" });
+
+      /* فتح واتساب فورًا برسالة الحجز جاهزة */
+      try { window.open(url, "_blank"); } catch (err) {}
     });
   }
 
